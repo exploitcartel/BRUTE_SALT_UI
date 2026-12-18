@@ -25,7 +25,7 @@
 ```
 
 ```diff
-@@ SALTED HASH CRACKING STATION  ·  v3.0  ·  © EXPLOITCARTEL @@
+@@ SALTED HASH CRACKING STATION  ·  v3.0  ·  © Edison Plaku — EXPLOITCARTEL @@
 + Argon2  ·  bcrypt  ·  PBKDF2  ·  Dictionary  ·  Brute Force  ·  Live Log
 ```
 
@@ -162,7 +162,7 @@ MODE 2 — BRUTE FORCE  (optional)
 
 ```
 ╔══════════════════════════════════════════════════════════════════════════╗
-║  ⬡  SALTED HASH CRACKING STATION                      © exploitcartel   ║
+║  ⬡  SALTED HASH CRACKING STATION                      © Edison Plaku   ║
 ╠═══════════════════════════════════╦══════════════════════════════════════╣
 ║  Hash input (one per line)        ║  Results                            ║
 ║  ┌─────────────────────────────┐  ║  ┌──┬──────────┬──────┬──────┬────┐ ║
@@ -252,7 +252,7 @@ pip install argon2-cffi bcrypt
 ▀▄▀▄▀▄  EXPLOITCARTEL  ▄▀▄▀▄▀
 ```
 
-**© exploitcartel 2026**
+**© Edison Plaku 2026**
 
 [![GitHub](https://img.shields.io/badge/GitHub-exploitcartel-0d1117?style=for-the-badge&logo=github&logoColor=3d8ef8)](https://github.com/exploitcartel)
 

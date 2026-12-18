@@ -14,7 +14,7 @@ import base64
 import itertools
 import string
 
-APP_TITLE = "Salted Hash Cracking Station © exploitcartel"
+APP_TITLE = "Salted Hash Cracking Station © Edison Plaku"
 
 ph = PasswordHasher()
 
@@ -295,7 +295,7 @@ class App(tk.Tk):
         tk.Label(title_bar, text="⬡  SALTED HASH CRACKING STATION",
                  bg=self.PANEL, fg=self.ACCENT,
                  font=("Segoe UI", 11, "bold")).pack(side="left", padx=16, pady=10)
-        tk.Label(title_bar, text="© exploitcartel",
+        tk.Label(title_bar, text="© Edison Plaku",
                  bg=self.PANEL, fg=self.MUTED,
                  font=("Segoe UI", 8)).pack(side="right", padx=16)
 
